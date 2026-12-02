@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Study Buddy</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <script defer src="visuals.js"></script>
+  <script defer src="figures-math.js"></script>
+  <script defer src="figures-other.js"></script>
+  <script defer src="figures-science.js"></script>
+  <script defer src="content.js"></script>
+  <!--TOPIC-SCRIPTS-->
+  <script defer src="topics-biology.js"></script>
+  <script defer src="topics-chemistry.js"></script>
+  <script defer src="topics-cs.js"></script>
+  <script defer src="topics-economics.js"></script>
+  <script defer src="topics-ext-biology.js"></script>
+  <script defer src="topics-ext-chemistry.js"></script>
+  <script defer src="topics-ext-earth-space.js"></script>
+  <script defer src="topics-ext-final.js"></script>
+  <script defer src="topics-ext-history.js"></script>
+  <script defer src="topics-ext-math-1.js"></script>
+  <script defer src="topics-ext-math-2.js"></script>
+  <script defer src="topics-ext-math-3.js"></script>
+  <script defer src="topics-ext-physics-1.js"></script>
+  <script defer src="topics-ext-physics-2.js"></script>
+  <script defer src="topics-ext-writing.js"></script>
+  <script defer src="topics-math-1.js"></script>
+  <script defer src="topics-math-2.js"></script>
+  <script defer src="topics-math-3.js"></script>
+  <script defer src="topics-math-4.js"></script>
+  <script defer src="topics-math-b5.js"></script>
+  <script defer src="topics-math-g1.js"></script>
+  <script defer src="topics-math-g2.js"></script>
+  <script defer src="topics-math-h2.js"></script>
+  <script defer src="topics-math-u1.js"></script>
+  <script defer src="topics-math-u2.js"></script>
+  <script defer src="topics-mixed-b3.js"></script>
+  <script defer src="topics-mixed-b4.js"></script>
+  <script defer src="topics-physics.js"></script>
+  <script defer src="topics-psych-p1.js"></script>
+  <script defer src="topics-psych-p2.js"></script>
+  <script defer src="topics-psych-p3.js"></script>
+  <script defer src="topics-psych-u1.js"></script>
+  <script defer src="topics-psych-u2.js"></script>
+  <script defer src="topics-psych-u3.js"></script>
+  <script defer src="topics-psych-u4.js"></script>
+  <script defer src="topics-psych-u5.js"></script>
+  <script defer src="topics-psych-u6.js"></script>
+  <script defer src="topics-psych-u7.js"></script>
+  <script defer src="topics-psych-g1.js"></script>
+  <script defer src="topics-psych-g2.js"></script>
+  <script defer src="topics-psych-g3.js"></script>
+  <script defer src="topics-psych-g4.js"></script>
+  <script defer src="topics-psych-g5.js"></script>
+  <script defer src="topics-psych-r1.js"></script>
+  <script defer src="topics-psych-r2.js"></script>
+  <script defer src="topics-psych-r3.js"></script>
+  <script defer src="topics-stat-h1.js"></script>
+  <script defer src="topics-stat-h2.js"></script>
+  <script defer src="topics-stat-h3.js"></script>
+  <script defer src="topics-stat-h4.js"></script>
+  <script defer src="topics-stat-u1.js"></script>
+  <script defer src="topics-stat-u2.js"></script>
+  <script defer src="topics-stat-u3.js"></script>
+  <script defer src="topics-stat-u4.js"></script>
+  <script defer src="topics-stat-u5.js"></script>
+  <script defer src="topics-stat-g1.js"></script>
+  <script defer src="topics-stat-g2.js"></script>
+  <script defer src="topics-stat-g3.js"></script>
+  <script defer src="topics-stat-g4.js"></script>
+  <script defer src="topics-stat-g5.js"></script>
+  <script defer src="topics-stat-g6.js"></script>
+  <script defer src="topics-stat-r1.js"></script>
+  <script defer src="topics-stat-r2.js"></script>
+  <script defer src="topics-stat-r3.js"></script>
+  <script defer src="topics-cs-h1.js"></script>
+  <script defer src="topics-cs-h2.js"></script>
+  <script defer src="topics-cs-h3.js"></script>
+  <script defer src="topics-cs-h4.js"></script>
+  <script defer src="topics-cs-h5.js"></script>
+  <script defer src="topics-cs-h6.js"></script>
+  <script defer src="topics-cs-u1.js"></script>
+  <script defer src="topics-cs-u2.js"></script>
+  <script defer src="topics-cs-u3.js"></script>
+  <script defer src="topics-cs-u4.js"></script>
+  <script defer src="topics-cs-u5.js"></script>
+  <script defer src="topics-cs-u6.js"></script>
+  <script defer src="topics-cs-u7.js"></script>
+  <script defer src="topics-cs-u8.js"></script>
+  <script defer src="topics-cs-u9.js"></script>
+  <script defer src="topics-cs-u10.js"></script>
+  <script defer src="topics-cs-u11.js"></script>
+  <script defer src="topics-cs-g1.js"></script>
+  <script defer src="topics-cs-g2.js"></script>
+  <script defer src="topics-cs-g3.js"></script>
+  <script defer src="topics-cs-g4.js"></script>
+  <script defer src="topics-cs-g5.js"></script>
+  <script defer src="topics-cs-g6.js"></script>
+  <script defer src="topics-cs-g7.js"></script>
+  <script defer src="topics-cs-r1.js"></script>
+  <script defer src="topics-cs-r2.js"></script>
+  <script defer src="topics-cs-r3.js"></script>
+  <script defer src="topics-cs-r4.js"></script>
+  <script defer src="topics-cs-r5.js"></script>
+  <script defer src="topics-math-g27.js"></script>
+  <script defer src="topics-math-g26.js"></script>
+  <script defer src="topics-math-g25.js"></script>
+  <script defer src="topics-math-g24.js"></script>
+  <script defer src="topics-math-g23.js"></script>
+  <script defer src="topics-math-g22.js"></script>
+  <script defer src="topics-math-g21.js"></script>
+  <script defer src="topics-math-g20.js"></script>
+  <script defer src="topics-math-g19.js"></script>
+  <script defer src="topics-math-g18.js"></script>
+  <script defer src="topics-math-g17.js"></script>
+  <script defer src="topics-math-g16.js"></script>
+  <script defer src="topics-math-g15.js"></script>
+  <script defer src="topics-math-g14.js"></script>
+  <script defer src="topics-math-g13.js"></script>
+  <script defer src="topics-math-g12.js"></script>
+  <script defer src="topics-math-g11.js"></script>
+  <script defer src="topics-math-g10.js"></script>
+  <script defer src="topics-math-g9.js"></script>
+  <script defer src="topics-math-g8.js"></script>
+  <script defer src="topics-math-g7.js"></script>
+  <script defer src="topics-math-g6.js"></script>
+  <script defer src="topics-math-g5.js"></script>
+  <script defer src="topics-math-g4.js"></script>
+  <script defer src="topics-math-g3.js"></script>
+  <script defer src="topics-math-g28.js"></script>
+  <script defer src="topics-math-g29.js"></script>
+  <script defer src="topics-math-g30.js"></script>
+  <script defer src="topics-math-g31.js"></script>
+  <script defer src="topics-math-g32.js"></script>
+  <script defer src="topics-math-g33.js"></script>
+  <script defer src="topics-math-g34.js"></script>
+  <script defer src="topics-math-g35.js"></script>
+  <script defer src="topics-math-g36.js"></script>
+  <script defer src="topics-math-g37.js"></script>
+  <script defer src="topics-math-g38.js"></script>
+  <script defer src="topics-math-g39.js"></script>
+  <script defer src="topics-math-g40.js"></script>
+  <script defer src="topics-math-g41.js"></script>
+  <script defer src="topics-math-g42.js"></script>
+  <script defer src="topics-math-g43.js"></script>
+  <script defer src="topics-math-g44.js"></script>
+  <script defer src="topics-math-g45.js"></script>
+  <script defer src="topics-math-g46.js"></script>
+  <script defer src="topics-math-g47.js"></script>
+  <script defer src="topics-math-g48.js"></script>
+  <script defer src="topics-math-g49.js"></script>
+  <script defer src="topics-math-g50.js"></script>
+  <script defer src="topics-math-g51.js"></script>
+  <script defer src="topics-math-g52.js"></script>
+  <script defer src="topics-math-g53.js"></script>
+  <script defer src="topics-math-g54.js"></script>
+  <script defer src="topics-math-g55.js"></script>
+  <script defer src="topics-math-g56.js"></script>
+  <script defer src="topics-math-g57.js"></script>
+  <script defer src="topics-math-g58.js"></script>
+  <script defer src="topics-math-g59.js"></script>
+  <script defer src="topics-math-g60.js"></script>
+  <script defer src="topics-math-g61.js"></script>
+  <script defer src="topics-math-g62.js"></script>
+  <script defer src="topics-math-g63.js"></script>
+  <script defer src="topics-math-g64.js"></script>
+  <script defer src="topics-math-g65.js"></script>
+  <script defer src="topics-math-g66.js"></script>
+  <script defer src="topics-math-g67.js"></script>
+  <script defer src="topics-math-g68.js"></script>
+  <script defer src="topics-math-g69.js"></script>
+  <script defer src="topics-math-g70.js"></script>
+  <script defer src="topics-math-g71.js"></script>
+  <script defer src="topics-math-g72.js"></script>
+  <script defer src="topics-math-g73.js"></script>
+  <script defer src="topics-math-g74.js"></script>
+  <script defer src="topics-math-g75.js"></script>
+  <script defer src="topics-math-g76.js"></script>
+  <script defer src="topics-math-g77.js"></script>
+  <script defer src="topics-math-g78.js"></script>
+  <script defer src="topics-math-g79.js"></script>
+  <script defer src="topics-math-g80.js"></script>
+  <script defer src="topics-math-g81.js"></script>
+  <script defer src="topics-math-g82.js"></script>
+  <script defer src="topics-math-g83.js"></script>
+  <script defer src="topics-math-g84.js"></script>
+  <script defer src="topics-math-g85.js"></script>
+  <script defer src="topics-math-g86.js"></script>
+  <script defer src="topics-math-g87.js"></script>
+  <script defer src="topics-math-g88.js"></script>
+  <script defer src="topics-math-g89.js"></script>
+  <script defer src="topics-math-g90.js"></script>
+  <script defer src="topics-math-g91.js"></script>
+  <script defer src="topics-math-g92.js"></script>
+  <script defer src="topics-math-g93.js"></script>
+  <script defer src="topics-math-g94.js"></script>
+  <script defer src="topics-math-g95.js"></script>
+  <script defer src="topics-math-g96.js"></script>
+  <script defer src="topics-math-g97.js"></script>
+  <script defer src="topics-math-g98.js"></script>
+  <script defer src="topics-math-g99.js"></script>
+  <script defer src="topics-math-g100.js"></script>
+  <script defer src="topics-math-g101.js"></script>
+  <script defer src="topics-math-g102.js"></script>
+  <script defer src="topics-math-u40.js"></script>
+  <script defer src="topics-math-u39.js"></script>
+  <script defer src="topics-math-u38.js"></script>
+  <script defer src="topics-math-u37.js"></script>
+  <script defer src="topics-math-u36.js"></script>
+  <script defer src="topics-math-u35.js"></script>
+  <script defer src="topics-math-u34.js"></script>
+  <script defer src="topics-math-u33.js"></script>
+  <script defer src="topics-math-u32.js"></script>
+  <script defer src="topics-math-u31.js"></script>
+  <script defer src="topics-math-u30.js"></script>
+  <script defer src="topics-math-u29.js"></script>
+  <script defer src="topics-math-u28.js"></script>
+  <script defer src="topics-math-u27.js"></script>
+  <script defer src="topics-math-u26.js"></script>
+  <script defer src="topics-math-u25.js"></script>
+  <script defer src="topics-math-u24.js"></script>
+  <script defer src="topics-math-u23.js"></script>
+  <script defer src="topics-math-u22.js"></script>
+  <script defer src="topics-math-u21.js"></script>
+  <script defer src="topics-math-u20.js"></script>
+  <script defer src="topics-math-u19.js"></script>
+  <script defer src="topics-math-u18.js"></script>
+  <script defer src="topics-math-u17.js"></script>
+  <script defer src="topics-math-u16.js"></script>
+  <script defer src="topics-math-u15.js"></script>
+  <script defer src="topics-math-u14.js"></script>
+  <script defer src="topics-math-u13.js"></script>
+  <script defer src="topics-math-u12.js"></script>
+  <script defer src="topics-math-u11.js"></script>
+  <script defer src="topics-math-u10.js"></script>
+  <script defer src="topics-math-h9.js"></script>
+  <script defer src="topics-math-h8.js"></script>
+  <script defer src="topics-math-h7.js"></script>
+  <script defer src="topics-math-h6.js"></script>
+  <script defer src="topics-math-h5.js"></script>
+  <script defer src="topics-math-h4.js"></script>
+  <script defer src="topics-math-h3.js"></script>
+  <script defer src="topics-math-h1.js"></script>
+  <script defer src="topics-psychology.js"></script>
+  <script defer src="topics-sci-b2.js"></script>
+  <script defer src="topics-sci-b6.js"></script>
+  <script defer src="guide.js"></script>
+  <script defer src="curriculum.js"></script>
+  <script defer src="curriculum-other.js"></script>
+  <script defer src="free-chem-bio.js"></script>
+  <script defer src="free-math-1.js"></script>
+  <script defer src="free-math-2.js"></script>
+  <script defer src="free-new-1.js"></script>
+  <script defer src="free-new-10.js"></script>
+  <script defer src="free-new-11.js"></script>
+  <script defer src="free-new-12.js"></script>
+  <script defer src="free-new-13.js"></script>
+  <script defer src="free-new-14.js"></script>
+  <script defer src="free-new-15.js"></script>
+  <script defer src="free-new-16.js"></script>
+  <script defer src="free-new-17.js"></script>
+  <script defer src="free-new-18.js"></script>
+  <script defer src="free-new-19.js"></script>
+  <script defer src="free-new-20.js"></script>
+  <script defer src="free-new-21.js"></script>
+  <script defer src="free-new-22.js"></script>
+  <script defer src="free-new-23.js"></script>
+  <script defer src="free-new-24.js"></script>
+  <script defer src="free-new-25.js"></script>
+  <script defer src="free-new-26.js"></script>
+  <script defer src="free-new-27.js"></script>
+  <script defer src="free-new-28.js"></script>
+  <script defer src="free-new-29.js"></script>
+  <script defer src="free-new-30.js"></script>
+  <script defer src="free-new-31.js"></script>
+  <script defer src="free-new-32.js"></script>
+  <script defer src="free-new-33.js"></script>
+  <script defer src="free-new-34.js"></script>
+  <script defer src="free-new-35.js"></script>
+  <script defer src="free-new-36.js"></script>
+  <script defer src="free-new-37.js"></script>
+  <script defer src="free-new-38.js"></script>
+  <script defer src="free-new-39.js"></script>
+  <script defer src="free-new-40.js"></script>
+  <script defer src="free-new-41.js"></script>
+  <script defer src="free-new-42.js"></script>
+  <script defer src="free-new-43.js"></script>
+  <script defer src="free-new-44.js"></script>
+  <script defer src="free-new-45.js"></script>
+  <script defer src="free-new-46.js"></script>
+  <script defer src="free-new-47.js"></script>
+  <script defer src="free-new-2.js"></script>
+  <script defer src="free-new-3.js"></script>
+  <script defer src="free-new-4.js"></script>
+  <script defer src="free-new-5.js"></script>
+  <script defer src="free-new-6.js"></script>
+  <script defer src="free-new-7.js"></script>
+  <script defer src="free-new-8.js"></script>
+  <script defer src="free-new-9.js"></script>
+  <script defer src="free-new-48.js"></script>
+  <script defer src="free-new-49.js"></script>
+  <script defer src="free-new-50.js"></script>
+  <script defer src="free-new-51.js"></script>
+  <script defer src="free-new-52.js"></script>
+  <script defer src="free-new-53.js"></script>
+  <script defer src="free-new-54.js"></script>
+  <script defer src="free-new-55.js"></script>
+  <script defer src="free-new-56.js"></script>
+  <script defer src="free-new-57.js"></script>
+  <script defer src="free-new-58.js"></script>
+  <script defer src="free-new-59.js"></script>
+  <script defer src="free-new-60.js"></script>
+  <script defer src="free-new-61.js"></script>
+  <script defer src="free-new-62.js"></script>
+  <script defer src="free-new-63.js"></script>
+  <script defer src="free-new-64.js"></script>
+  <script defer src="free-new-65.js"></script>
+  <script defer src="free-new-66.js"></script>
+  <script defer src="free-new-67.js"></script>
+  <script defer src="free-new-68.js"></script>
+  <script defer src="free-new-69.js"></script>
+  <script defer src="free-new-70.js"></script>
+  <script defer src="free-new-71.js"></script>
+  <script defer src="free-new-72.js"></script>
+  <script defer src="free-new-73.js"></script>
+  <script defer src="free-new-74.js"></script>
+  <script defer src="free-new-75.js"></script>
+  <script defer src="free-new-76.js"></script>
+  <script defer src="free-new-77.js"></script>
+  <script defer src="free-new-78.js"></script>
+  <script defer src="free-new-79.js"></script>
+  <script defer src="free-new-80.js"></script>
+  <script defer src="free-new-81.js"></script>
+  <script defer src="free-new-82.js"></script>
+  <script defer src="free-new-83.js"></script>
+  <script defer src="free-new-84.js"></script>
+  <script defer src="free-new-85.js"></script>
+  <script defer src="free-new-86.js"></script>
+  <script defer src="free-new-87.js"></script>
+  <script defer src="free-new-88.js"></script>
+  <script defer src="free-new-89.js"></script>
+  <script defer src="free-new-90.js"></script>
+  <script defer src="free-new-91.js"></script>
+  <script defer src="free-new-92.js"></script>
+  <script defer src="free-new-93.js"></script>
+  <script defer src="free-new-94.js"></script>
+  <script defer src="free-new-95.js"></script>
+  <script defer src="free-new-96.js"></script>
+  <script defer src="free-new-97.js"></script>
+  <script defer src="free-new-98.js"></script>
+  <script defer src="free-new-99.js"></script>
+  <script defer src="free-new-100.js"></script>
+  <script defer src="free-new-101.js"></script>
+  <script defer src="free-new-102.js"></script>
+  <script defer src="free-new-103.js"></script>
+  <script defer src="free-new-104.js"></script>
+  <script defer src="free-new-105.js"></script>
+  <script defer src="free-new-106.js"></script>
+  <script defer src="free-new-107.js"></script>
+  <script defer src="free-new-108.js"></script>
+  <script defer src="free-new-109.js"></script>
+  <script defer src="free-new-110.js"></script>
+  <script defer src="free-new-111.js"></script>
+  <script defer src="free-new-112.js"></script>
+  <script defer src="free-new-113.js"></script>
+  <script defer src="free-new-114.js"></script>
+  <script defer src="free-new-115.js"></script>
+  <script defer src="free-new-116.js"></script>
+  <script defer src="free-new-117.js"></script>
+  <script defer src="free-other.js"></script>
+  <script defer src="free-physics.js"></script>
+  <script defer src="app.js"></script>
+  <script defer src="explorer.js"></script>
+</head>
+<body>
+  <div id="reading-bar" aria-hidden="true"></div>
+  <header class="hero">
+    <div class="hero-inner">
+      <h1>Study Buddy</h1>
+      <p class="subtitle">Enter a topic. Get a review guide and a test that sends you back to what you missed.</p>
+    </div>
+  </header>
+
+  <main>
+    <p class="notice">Built-in guides across math, statistics, science, computer science, economics, psychology, history and writing. Every subject is organized by level and field in the browse panel below the topic box.</p>
+
+    <form id="topic-form" novalidate>
+      <label for="topic" class="field-label">Topic or concept</label>
+      <input id="topic" type="text" list="topic-list" placeholder="e.g. chain rule, photosynthesis" autocomplete="off">
+      <datalist id="topic-list"></datalist>
+      <div class="chips" aria-label="Example topics">
+        <span class="chips-label">Try:</span>
+        <button type="button" class="chip" data-topic="derivatives">Derivatives</button>
+        <button type="button" class="chip" data-topic="quadratic formula">Quadratic formula</button>
+        <button type="button" class="chip" data-topic="probability">Probability</button>
+      </div>
+
+      <details class="browse" open>
+        <summary>Browse by discipline, level and field (<span id="browse-count"></span> guides ready)</summary>
+        <div id="explorer"></div>
+      </details>
+
+      <fieldset>
+        <legend>Your level</legend>
+        <div class="tiles">
+          <label class="tile"><input type="radio" name="level" value="new" checked>
+            <span class="tile-body"><span class="tile-icon" aria-hidden="true">🌱</span><strong>New</strong><small>Teach me from scratch. Starts with the basics.</small></span></label>
+          <label class="tile"><input type="radio" name="level" value="some">
+            <span class="tile-body"><span class="tile-icon" aria-hidden="true">📘</span><strong>Some</strong><small>Skip the basics and start at the key ideas.</small></span></label>
+          <label class="tile"><input type="radio" name="level" value="refresh">
+            <span class="tile-body"><span class="tile-icon" aria-hidden="true">⚡</span><strong>Refresher</strong><small>Only common mistakes and a formula sheet.</small></span></label>
+        </div>
+      </fieldset>
+
+      <div id="known-wrap" hidden>
+        <label for="known" class="field-label">What you already know (optional)</label>
+        <textarea id="known" rows="2" placeholder="e.g. power rule, not chain rule"></textarea>
+      </div>
+
+      <fieldset>
+        <legend>Detail</legend>
+        <div class="tiles two">
+          <label class="tile"><input type="radio" name="detail" value="concise" checked>
+            <span class="tile-body"><span class="tile-icon" aria-hidden="true">🎯</span><strong>Concise</strong><small>Just the essentials. About a two-minute read.</small></span></label>
+          <label class="tile"><input type="radio" name="detail" value="thorough">
+            <span class="tile-body"><span class="tile-icon" aria-hidden="true">🔬</span><strong>Thorough</strong><small>Adds intuition, more examples, theorems and proofs.</small></span></label>
+        </div>
+      </fieldset>
+
+      <button type="submit" class="primary">Generate guide</button>
+    </form>
+
+    <p id="message" role="alert" hidden></p>
+    <section id="guide-view" hidden></section>
+    <section id="test-view" hidden></section>
+  </main>
+</body>
+</html>

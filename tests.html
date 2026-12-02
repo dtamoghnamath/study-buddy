@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Study Buddy tests</title>
+  <script src="visuals.js"></script>
+  <script src="figures-math.js"></script>
+  <script src="figures-other.js"></script>
+  <script src="figures-science.js"></script>
+  <script src="content.js"></script>
+  <script src="topics-biology.js"></script>
+  <script src="topics-chemistry.js"></script>
+  <script src="topics-cs.js"></script>
+  <script src="topics-economics.js"></script>
+  <script src="topics-ext-biology.js"></script>
+  <script src="topics-ext-chemistry.js"></script>
+  <script src="topics-ext-earth-space.js"></script>
+  <script src="topics-ext-final.js"></script>
+  <script src="topics-ext-history.js"></script>
+  <script src="topics-ext-math-1.js"></script>
+  <script src="topics-ext-math-2.js"></script>
+  <script src="topics-ext-math-3.js"></script>
+  <script src="topics-ext-physics-1.js"></script>
+  <script src="topics-ext-physics-2.js"></script>
+  <script src="topics-ext-writing.js"></script>
+  <script src="topics-math-1.js"></script>
+  <script src="topics-math-2.js"></script>
+  <script src="topics-math-3.js"></script>
+  <script src="topics-math-4.js"></script>
+  <script src="topics-math-b5.js"></script>
+  <script src="topics-math-g1.js"></script>
+  <script src="topics-math-g2.js"></script>
+  <script src="topics-math-h2.js"></script>
+  <script src="topics-math-u1.js"></script>
+  <script src="topics-math-u2.js"></script>
+  <script src="topics-mixed-b3.js"></script>
+  <script src="topics-mixed-b4.js"></script>
+  <script src="topics-physics.js"></script>
+  <script src="topics-psych-p1.js"></script>
+  <script src="topics-psych-p2.js"></script>
+  <script src="topics-psych-p3.js"></script>
+  <script src="topics-psych-u1.js"></script>
+  <script src="topics-psych-u2.js"></script>
+  <script src="topics-psych-u3.js"></script>
+  <script src="topics-psych-u4.js"></script>
+  <script src="topics-psych-u5.js"></script>
+  <script src="topics-psych-u6.js"></script>
+  <script src="topics-psych-u7.js"></script>
+  <script src="topics-psych-g1.js"></script>
+  <script src="topics-psych-g2.js"></script>
+  <script src="topics-psych-g3.js"></script>
+  <script src="topics-psych-g4.js"></script>
+  <script src="topics-psych-g5.js"></script>
+  <script src="topics-psych-r1.js"></script>
+  <script src="topics-psych-r2.js"></script>
+  <script src="topics-psych-r3.js"></script>
+  <script src="topics-stat-h1.js"></script>
+  <script src="topics-stat-h2.js"></script>
+  <script src="topics-stat-h3.js"></script>
+  <script src="topics-stat-h4.js"></script>
+  <script src="topics-stat-u1.js"></script>
+  <script src="topics-stat-u2.js"></script>
+  <script src="topics-stat-u3.js"></script>
+  <script src="topics-stat-u4.js"></script>
+  <script src="topics-stat-u5.js"></script>
+  <script src="topics-stat-g1.js"></script>
+  <script src="topics-stat-g2.js"></script>
+  <script src="topics-stat-g3.js"></script>
+  <script src="topics-stat-g4.js"></script>
+  <script src="topics-stat-g5.js"></script>
+  <script src="topics-stat-g6.js"></script>
+  <script src="topics-stat-r1.js"></script>
+  <script src="topics-stat-r2.js"></script>
+  <script src="topics-stat-r3.js"></script>
+  <script src="topics-cs-h1.js"></script>
+  <script src="topics-cs-h2.js"></script>
+  <script src="topics-cs-h3.js"></script>
+  <script src="topics-cs-h4.js"></script>
+  <script src="topics-cs-h5.js"></script>
+  <script src="topics-cs-h6.js"></script>
+  <script src="topics-cs-u1.js"></script>
+  <script src="topics-cs-u2.js"></script>
+  <script src="topics-cs-u3.js"></script>
+  <script src="topics-cs-u4.js"></script>
+  <script src="topics-cs-u5.js"></script>
+  <script src="topics-cs-u6.js"></script>
+  <script src="topics-cs-u7.js"></script>
+  <script src="topics-cs-u8.js"></script>
+  <script src="topics-cs-u9.js"></script>
+  <script src="topics-cs-u10.js"></script>
+  <script src="topics-cs-u11.js"></script>
+  <script src="topics-cs-g1.js"></script>
+  <script src="topics-cs-g2.js"></script>
+  <script src="topics-cs-g3.js"></script>
+  <script src="topics-cs-g4.js"></script>
+  <script src="topics-cs-g5.js"></script>
+  <script src="topics-cs-g6.js"></script>
+  <script src="topics-cs-g7.js"></script>
+  <script src="topics-cs-r1.js"></script>
+  <script src="topics-cs-r2.js"></script>
+  <script src="topics-cs-r3.js"></script>
+  <script src="topics-cs-r4.js"></script>
+  <script src="topics-cs-r5.js"></script>
+  <script src="topics-math-g27.js"></script>
+  <script src="topics-math-g26.js"></script>
+  <script src="topics-math-g25.js"></script>
+  <script src="topics-math-g24.js"></script>
+  <script src="topics-math-g23.js"></script>
+  <script src="topics-math-g22.js"></script>
+  <script src="topics-math-g21.js"></script>
+  <script src="topics-math-g20.js"></script>
+  <script src="topics-math-g19.js"></script>
+  <script src="topics-math-g18.js"></script>
+  <script src="topics-math-g17.js"></script>
+  <script src="topics-math-g16.js"></script>
+  <script src="topics-math-g15.js"></script>
+  <script src="topics-math-g14.js"></script>
+  <script src="topics-math-g13.js"></script>
+  <script src="topics-math-g12.js"></script>
+  <script src="topics-math-g11.js"></script>
+  <script src="topics-math-g10.js"></script>
+  <script src="topics-math-g9.js"></script>
+  <script src="topics-math-g8.js"></script>
+  <script src="topics-math-g7.js"></script>
+  <script src="topics-math-g6.js"></script>
+  <script src="topics-math-g5.js"></script>
+  <script src="topics-math-g4.js"></script>
+  <script src="topics-math-g3.js"></script>
+  <script src="topics-math-g28.js"></script>
+  <script src="topics-math-g29.js"></script>
+  <script src="topics-math-g30.js"></script>
+  <script src="topics-math-g31.js"></script>
+  <script src="topics-math-g32.js"></script>
+  <script src="topics-math-g33.js"></script>
+  <script src="topics-math-g34.js"></script>
+  <script src="topics-math-g35.js"></script>
+  <script src="topics-math-g36.js"></script>
+  <script src="topics-math-g37.js"></script>
+  <script src="topics-math-g38.js"></script>
+  <script src="topics-math-g39.js"></script>
+  <script src="topics-math-g40.js"></script>
+  <script src="topics-math-g41.js"></script>
+  <script src="topics-math-g42.js"></script>
+  <script src="topics-math-g43.js"></script>
+  <script src="topics-math-g44.js"></script>
+  <script src="topics-math-g45.js"></script>
+  <script src="topics-math-g46.js"></script>
+  <script src="topics-math-g47.js"></script>
+  <script src="topics-math-g48.js"></script>
+  <script src="topics-math-g49.js"></script>
+  <script src="topics-math-g50.js"></script>
+  <script src="topics-math-g51.js"></script>
+  <script src="topics-math-g52.js"></script>
+  <script src="topics-math-g53.js"></script>
+  <script src="topics-math-g54.js"></script>
+  <script src="topics-math-g55.js"></script>
+  <script src="topics-math-g56.js"></script>
+  <script src="topics-math-g57.js"></script>
+  <script src="topics-math-g58.js"></script>
+  <script src="topics-math-g59.js"></script>
+  <script src="topics-math-g60.js"></script>
+  <script src="topics-math-g61.js"></script>
+  <script src="topics-math-g62.js"></script>
+  <script src="topics-math-g63.js"></script>
+  <script src="topics-math-g64.js"></script>
+  <script src="topics-math-g65.js"></script>
+  <script src="topics-math-g66.js"></script>
+  <script src="topics-math-g67.js"></script>
+  <script src="topics-math-g68.js"></script>
+  <script src="topics-math-g69.js"></script>
+  <script src="topics-math-g70.js"></script>
+  <script src="topics-math-g71.js"></script>
+  <script src="topics-math-g72.js"></script>
+  <script src="topics-math-g73.js"></script>
+  <script src="topics-math-g74.js"></script>
+  <script src="topics-math-g75.js"></script>
+  <script src="topics-math-g76.js"></script>
+  <script src="topics-math-g77.js"></script>
+  <script src="topics-math-g78.js"></script>
+  <script src="topics-math-g79.js"></script>
+  <script src="topics-math-g80.js"></script>
+  <script src="topics-math-g81.js"></script>
+  <script src="topics-math-g82.js"></script>
+  <script src="topics-math-g83.js"></script>
+  <script src="topics-math-g84.js"></script>
+  <script src="topics-math-g85.js"></script>
+  <script src="topics-math-g86.js"></script>
+  <script src="topics-math-g87.js"></script>
+  <script src="topics-math-g88.js"></script>
+  <script src="topics-math-g89.js"></script>
+  <script src="topics-math-g90.js"></script>
+  <script src="topics-math-g91.js"></script>
+  <script src="topics-math-g92.js"></script>
+  <script src="topics-math-g93.js"></script>
+  <script src="topics-math-g94.js"></script>
+  <script src="topics-math-g95.js"></script>
+  <script src="topics-math-g96.js"></script>
+  <script src="topics-math-g97.js"></script>
+  <script src="topics-math-g98.js"></script>
+  <script src="topics-math-g99.js"></script>
+  <script src="topics-math-g100.js"></script>
+  <script src="topics-math-g101.js"></script>
+  <script src="topics-math-g102.js"></script>
+  <script src="topics-math-u40.js"></script>
+  <script src="topics-math-u39.js"></script>
+  <script src="topics-math-u38.js"></script>
+  <script src="topics-math-u37.js"></script>
+  <script src="topics-math-u36.js"></script>
+  <script src="topics-math-u35.js"></script>
+  <script src="topics-math-u34.js"></script>
+  <script src="topics-math-u33.js"></script>
+  <script src="topics-math-u32.js"></script>
+  <script src="topics-math-u31.js"></script>
+  <script src="topics-math-u30.js"></script>
+  <script src="topics-math-u29.js"></script>
+  <script src="topics-math-u28.js"></script>
+  <script src="topics-math-u27.js"></script>
+  <script src="topics-math-u26.js"></script>
+  <script src="topics-math-u25.js"></script>
+  <script src="topics-math-u24.js"></script>
+  <script src="topics-math-u23.js"></script>
+  <script src="topics-math-u22.js"></script>
+  <script src="topics-math-u21.js"></script>
+  <script src="topics-math-u20.js"></script>
+  <script src="topics-math-u19.js"></script>
+  <script src="topics-math-u18.js"></script>
+  <script src="topics-math-u17.js"></script>
+  <script src="topics-math-u16.js"></script>
+  <script src="topics-math-u15.js"></script>
+  <script src="topics-math-u14.js"></script>
+  <script src="topics-math-u13.js"></script>
+  <script src="topics-math-u12.js"></script>
+  <script src="topics-math-u11.js"></script>
+  <script src="topics-math-u10.js"></script>
+  <script src="topics-math-h9.js"></script>
+  <script src="topics-math-h8.js"></script>
+  <script src="topics-math-h7.js"></script>
+  <script src="topics-math-h6.js"></script>
+  <script src="topics-math-h5.js"></script>
+  <script src="topics-math-h4.js"></script>
+  <script src="topics-math-h3.js"></script>
+  <script src="topics-math-h1.js"></script>
+  <script src="topics-psychology.js"></script>
+  <script src="topics-sci-b2.js"></script>
+  <script src="topics-sci-b6.js"></script>
+  <script src="guide.js"></script>
+  <script src="curriculum.js"></script>
+  <script src="curriculum-other.js"></script>
+  <script src="free-chem-bio.js"></script>
+  <script src="free-math-1.js"></script>
+  <script src="free-math-2.js"></script>
+  <script src="free-new-1.js"></script>
+  <script src="free-new-10.js"></script>
+  <script src="free-new-11.js"></script>
+  <script src="free-new-12.js"></script>
+  <script src="free-new-13.js"></script>
+  <script src="free-new-14.js"></script>
+  <script src="free-new-15.js"></script>
+  <script src="free-new-16.js"></script>
+  <script src="free-new-17.js"></script>
+  <script src="free-new-18.js"></script>
+  <script src="free-new-19.js"></script>
+  <script src="free-new-20.js"></script>
+  <script src="free-new-21.js"></script>
+  <script src="free-new-22.js"></script>
+  <script src="free-new-23.js"></script>
+  <script src="free-new-24.js"></script>
+  <script src="free-new-25.js"></script>
+  <script src="free-new-26.js"></script>
+  <script src="free-new-27.js"></script>
+  <script src="free-new-28.js"></script>
+  <script src="free-new-29.js"></script>
+  <script src="free-new-30.js"></script>
+  <script src="free-new-31.js"></script>
+  <script src="free-new-32.js"></script>
+  <script src="free-new-33.js"></script>
+  <script src="free-new-34.js"></script>
+  <script src="free-new-35.js"></script>
+  <script src="free-new-36.js"></script>
+  <script src="free-new-37.js"></script>
+  <script src="free-new-38.js"></script>
+  <script src="free-new-39.js"></script>
+  <script src="free-new-40.js"></script>
+  <script src="free-new-41.js"></script>
+  <script src="free-new-42.js"></script>
+  <script src="free-new-43.js"></script>
+  <script src="free-new-44.js"></script>
+  <script src="free-new-45.js"></script>
+  <script src="free-new-46.js"></script>
+  <script src="free-new-47.js"></script>
+  <script src="free-new-2.js"></script>
+  <script src="free-new-3.js"></script>
+  <script src="free-new-4.js"></script>
+  <script src="free-new-5.js"></script>
+  <script src="free-new-6.js"></script>
+  <script src="free-new-7.js"></script>
+  <script src="free-new-8.js"></script>
+  <script src="free-new-9.js"></script>
+  <script src="free-new-48.js"></script>
+  <script src="free-new-49.js"></script>
+  <script src="free-new-50.js"></script>
+  <script src="free-new-51.js"></script>
+  <script src="free-new-52.js"></script>
+  <script src="free-new-53.js"></script>
+  <script src="free-new-54.js"></script>
+  <script src="free-new-55.js"></script>
+  <script src="free-new-56.js"></script>
+  <script src="free-new-57.js"></script>
+  <script src="free-new-58.js"></script>
+  <script src="free-new-59.js"></script>
+  <script src="free-new-60.js"></script>
+  <script src="free-new-61.js"></script>
+  <script src="free-new-62.js"></script>
+  <script src="free-new-63.js"></script>
+  <script src="free-new-64.js"></script>
+  <script src="free-new-65.js"></script>
+  <script src="free-new-66.js"></script>
+  <script src="free-new-67.js"></script>
+  <script src="free-new-68.js"></script>
+  <script src="free-new-69.js"></script>
+  <script src="free-new-70.js"></script>
+  <script src="free-new-71.js"></script>
+  <script src="free-new-72.js"></script>
+  <script src="free-new-73.js"></script>
+  <script src="free-new-74.js"></script>
+  <script src="free-new-75.js"></script>
+  <script src="free-new-76.js"></script>
+  <script src="free-new-77.js"></script>
+  <script src="free-new-78.js"></script>
+  <script src="free-new-79.js"></script>
+  <script src="free-new-80.js"></script>
+  <script src="free-new-81.js"></script>
+  <script src="free-new-82.js"></script>
+  <script src="free-new-83.js"></script>
+  <script src="free-new-84.js"></script>
+  <script src="free-new-85.js"></script>
+  <script src="free-new-86.js"></script>
+  <script src="free-new-87.js"></script>
+  <script src="free-new-88.js"></script>
+  <script src="free-new-89.js"></script>
+  <script src="free-new-90.js"></script>
+  <script src="free-new-91.js"></script>
+  <script src="free-new-92.js"></script>
+  <script src="free-new-93.js"></script>
+  <script src="free-new-94.js"></script>
+  <script src="free-new-95.js"></script>
+  <script src="free-new-96.js"></script>
+  <script src="free-new-97.js"></script>
+  <script src="free-new-98.js"></script>
+  <script src="free-new-99.js"></script>
+  <script src="free-new-100.js"></script>
+  <script src="free-new-101.js"></script>
+  <script src="free-new-102.js"></script>
+  <script src="free-new-103.js"></script>
+  <script src="free-new-104.js"></script>
+  <script src="free-new-105.js"></script>
+  <script src="free-new-106.js"></script>
+  <script src="free-new-107.js"></script>
+  <script src="free-new-108.js"></script>
+  <script src="free-new-109.js"></script>
+  <script src="free-new-110.js"></script>
+  <script src="free-new-111.js"></script>
+  <script src="free-new-112.js"></script>
+  <script src="free-new-113.js"></script>
+  <script src="free-new-114.js"></script>
+  <script src="free-new-115.js"></script>
+  <script src="free-new-116.js"></script>
+  <script src="free-new-117.js"></script>
+  <script src="free-other.js"></script>
+  <script src="free-physics.js"></script>
+</head>
+<body>
+  <h1>Study Buddy tests</h1>
+  <pre id="out"></pre>
+  <script>
+    const results = [];
+    function check(name, condition) { results.push(`${condition ? "PASS" : "FAIL"}  ${name}`); }
+    const headings = (topic, level, known, detail) => buildGuide(topic, level, known, detail).sections.map((s) => s.heading);
+    const calc = TOPICS[0];
+
+    check("finds derivatives from a sentence", findTopic("I have a quiz on the chain rule", TOPICS)?.id === "derivatives");
+    check("finds quadratics from the formula name", findTopic("quadratic formula", TOPICS)?.id === "quadratics");
+    check("unknown subject returns null", findTopic("medieval pottery", TOPICS) === null);
+    check("empty input returns null", findTopic("   ", TOPICS) === null);
+    check("novices start with the basics", headings(calc, "new")[0] === "Basics");
+    check("'some' skips the basics", !headings(calc, "some").includes("Basics"));
+    check("'some' echoes what they know", headings(calc, "some", "the power rule").includes("Your starting point"));
+    check("refresher is short", headings(calc, "refresh").length === 2);
+    check("every quiz answer index is valid", TOPICS.every((t) => t.quiz.every((q) => q.answer >= 0 && q.answer < q.choices.length)));
+
+    check("concise has no theory", !headings(calc, "new", "", "concise").includes("Theory and proofs"));
+    check("thorough adds theory", headings(calc, "new", "", "thorough").includes("Theory and proofs"));
+    check("thorough works for refresher", headings(calc, "refresh", "", "thorough").includes("Theory and proofs"));
+    const blockCount = (topic, detail) => buildGuide(topic, "new", "", detail).sections.reduce((n, s) => n + s.blocks.length, 0);
+    check("thorough is much longer than concise", TOPICS.every((t) => blockCount(t, "thorough") >= 2 * blockCount(t, "concise")));
+    check("every topic has theory and at least 5 proof blocks", TOPICS.every((t) => t.theory.length >= 3 && t.proofs.length >= 5));
+
+    const headingsFor = (t) => ["Basics", "Key ideas", "Worked examples", t.theoryHeading || "Theory and proofs", "Common mistakes", "Quick reference"];
+    const testFor = (topic, level, detail) => buildTest(topic, buildGuide(topic, level, "", detail));
+    check("every quiz question names a real section", TOPICS.every((t) => t.quiz.every((q) => headingsFor(t).includes(q.section))));
+    check("test questions only come from guide sections", TOPICS.every((t) => ["new", "some", "refresh"].every((level) => ["concise", "thorough"].every((detail) => {
+      const guide = buildGuide(t, level, "", detail);
+      const headings = guide.sections.map((s) => s.heading);
+      return buildTest(t, guide).every((q) => headings.includes(q.section));
+    }))));
+    check("concise tests have no thorough-only questions", TOPICS.every((t) => testFor(t, "new", "concise").every((q) => !q.thorough)));
+    check("concise tests have no theory questions", TOPICS.every((t) => testFor(t, "new", "concise").every((q) => q.section !== (t.theoryHeading || "Theory and proofs"))));
+    check("thorough tests include theory questions", TOPICS.every((t) => testFor(t, "new", "thorough").some((q) => q.section === (t.theoryHeading || "Theory and proofs"))));
+    check("refresher tests cover only mistakes and reference", TOPICS.every((t) => testFor(t, "refresh", "concise").every((q) => ["Common mistakes", "Quick reference"].includes(q.section))));
+    check("at most two questions per section", TOPICS.every((t) => {
+      const counts = {};
+      testFor(t, "new", "thorough").filter((q) => q.kind !== "open").forEach((q) => { counts[q.section] = (counts[q.section] || 0) + 1; });
+      return Object.values(counts).every((n) => n <= 2);
+    }));
+    check("every guide section has a test question", TOPICS.every((t) => ["new", "some", "refresh"].every((level) => ["concise", "thorough"].every((detail) => {
+      const guide = buildGuide(t, level, "", detail);
+      const covered = new Set(buildTest(t, guide).map((q) => q.section));
+      return guide.sections.filter((s) => headingsFor(t).includes(s.heading)).every((s) => covered.has(s.heading));
+    }))));
+    const fake = { title: "T", sections: [{ heading: "Key ideas", blocks: ["x"] }], quiz: [{ section: "Key ideas", q: "q", choices: ["a", "b", "c", "d"], answer: 0, why: "w" }] };
+    check("generated guides keep their sections", guideFromGenerated(fake, "new", "", "concise").guide.sections.length === 1);
+    check("generated guides keep their questions", guideFromGenerated(fake, "new", "", "concise").questions.length === 1);
+    check("generated 'some' guide adds the starting point", guideFromGenerated(fake, "some", "limits", "concise").guide.sections[0].heading === "Your starting point");
+    check("generated 'some' guide without notes adds nothing", guideFromGenerated(fake, "some", "", "concise").guide.sections.length === 1);
+    check("every topic has a stage", TOPICS.every((t) => STAGE_ORDER.includes(t.stage)));
+    check("topic ids are unique", new Set(TOPICS.map((t) => t.id)).size === TOPICS.length);
+    check("every topic has a subject and keywords", TOPICS.every((t) => t.subject && t.keywords.length >= 3));
+    check("every section has at least 2 quiz questions per topic", TOPICS.every((t) => headingsFor(t).every((h) => t.quiz.filter((q) => q.section === h).length >= 2)));
+    check("every question has 4 distinct non-empty choices", TOPICS.every((t) => t.quiz.every((q) => q.choices.length === 4 && new Set(q.choices).size === 4 && q.choices.every((c) => c.trim()) && q.why.trim())));
+    check("each topic matches its own title", TOPICS.every((t) => findTopic(t.title, TOPICS)?.id === t.id));
+    check("shuffling keeps the right answer", TOPICS.every((t) => t.quiz.every((q) => { const s = shuffleChoices(q); return s.choices[s.answer] === q.choices[q.answer]; })));
+    const expectedMatches = { mole: "stoichiometry", photosynthesis: "photosynthesis-respiration", "the krebs cycle": "photosynthesis-respiration", "supply and demand": "supply-demand", "big o": "big-o", mitosis: "mitosis-cell-cycle", "ohm's law": "circuits", bayes: "probability", "compound interest": "time-value-of-money", limit: "limits", "pythagorean theorem": "geometry", recursion: "sorting-recursion", "p-value": "hypothesis-testing", mendel: "genetics", "newtons second law": "newtons-laws", inflation: "macroeconomics" };
+    for (const [query, id] of Object.entries(expectedMatches)) check(`"${query}" finds ${id}`, findTopic(query, TOPICS)?.id === id);
+    check("keywords match whole words only", findTopic("quantum entanglement", TOPICS) === null);
+    check("unrelated text finds nothing", findTopic("medieval pottery glazes", TOPICS) === null);
+    check("suggestions find related topics", suggestTopics("cell division", TOPICS).some((t) => t.id === "cell-biology"));
+    check("topics group by subject", groupBySubject(TOPICS).size >= 6);
+    const parse = (svg) => new DOMParser().parseFromString(svg, "image/svg+xml");
+    check("every topic has at least 2 diagrams", TOPICS.every((t) => (FIGURES[t.id] || []).length >= 2));
+    check("no diagrams for unknown topics", Object.keys(FIGURES).every((id) => TOPICS.some((t) => t.id === id)));
+    check("every diagram is valid SVG with a label and caption", TOPICS.every((t) => (FIGURES[t.id] || []).every((f) => { const doc = parse(f.svg); return !doc.querySelector("parsererror") && doc.documentElement.getAttribute("aria-label") && f.caption.trim().length > 20; })));
+    check("diagrams contain no NaN or Infinity", TOPICS.every((t) => (FIGURES[t.id] || []).every((f) => !/\bNaN\b|Infinity/.test(f.svg))));
+    check("diagram sections are real section headings", TOPICS.every((t) => (FIGURES[t.id] || []).every((f) => headingsFor(t).includes(f.section))));
+    const figureCount = (guide) => guide.sections.reduce((n, s) => n + (s.figures || []).length, 0);
+    check("concise guides show the non-thorough diagrams", TOPICS.every((t) => figureCount(buildGuide(t, "new", "", "concise")) === (FIGURES[t.id] || []).filter((f) => !f.thoroughOnly).length));
+    check("thorough guides show every diagram", TOPICS.every((t) => figureCount(buildGuide(t, "new", "", "thorough")) === (FIGURES[t.id] || []).length));
+    check("refresher guides keep their diagrams", TOPICS.every((t) => figureCount(buildGuide(t, "refresh", "", "concise")) === (FIGURES[t.id] || []).filter((f) => !f.thoroughOnly).length));
+    const disciplines = Object.keys(CURRICULUM);
+    const entriesOf = (name) => CURRICULUM[name].flatMap((l) => l.fields.flatMap((f) => f.concepts.map(conceptEntry)));
+    check("every subject has a map", [...new Set(TOPICS.map((t) => t.subject))].every((s) => CURRICULUM[s]));
+    check("every map has the four levels in order", disciplines.every((d) => CURRICULUM[d].map((l) => l.level).join("|") === STAGE_ORDER.join("|")));
+    check("every field has concepts", disciplines.every((d) => CURRICULUM[d].every((l) => l.fields.length >= 2 && l.fields.every((f) => f.concepts.length >= 3))));
+    check("every map link points at a real topic", curriculumIds().every((id) => TOPICS.some((t) => t.id === id)));
+    check("no topic appears twice in one map", disciplines.every((d) => new Set(curriculumIds(d)).size === curriculumIds(d).length));
+    check("every topic is in its subject's map", TOPICS.every((t) => curriculumIds(t.subject).includes(t.id)));
+    check("every math and statistics topic is in the math map", TOPICS.filter((t) => ["Mathematics", "Statistics"].includes(t.subject)).every((t) => curriculumIds("Mathematics").includes(t.id)));
+    check("linked topics sit in the level their panel says", disciplines.every((d) => CURRICULUM[d].every((l) => l.fields.every((f) => f.concepts.map(conceptEntry).filter((c) => c.id).every((c) => TOPICS.find((t) => t.id === c.id).stage === l.level)))));
+    check("concept titles are unique within a level", disciplines.every((d) => CURRICULUM[d].every((l) => { const titles = l.fields.flatMap((f) => f.concepts.map((c) => conceptEntry(c).title)); return new Set(titles).size === titles.length; })));
+    check("explorer falls back to topics for a subject with no map", buildDiscipline("Nonexistent", TOPICS).length === 0);
+    const openOf = (t, detail) => testFor(t, "new", detail).filter((q) => q.kind === "open");
+    check("free-response entries belong to real topics", Object.keys(FREE_RESPONSE).every((id) => TOPICS.some((t) => t.id === id)));
+    check("every topic has at least two free-response questions", TOPICS.every((t) => (FREE_RESPONSE[t.id] || []).length >= 2));
+    check("every free-response question asks for writing and has a worked answer", TOPICS.every((t) => (FREE_RESPONSE[t.id] || []).every((item) => item.q.trim().length > 40 && item.answer.length > 0 && item.answer.every((b) => b.trim()) && item.answer.join(" ").length > 120)));
+    check("free-response questions in one topic are different", TOPICS.every((t) => { const qs = (FREE_RESPONSE[t.id] || []).map((i) => i.q); return new Set(qs).size === qs.length; }));
+    check("free-response questions do not reuse the guide's proof leads", TOPICS.every((t) => (FREE_RESPONSE[t.id] || []).every((item) => !t.proofs.some((p) => p.startsWith("**" + item.q)))));
+    check("thorough tests have two free-response questions in the theory section", TOPICS.every((t) => { const open = openOf(t, "thorough"); return open.length === 2 && open.every((q) => q.section === (t.theoryHeading || "Theory and proofs")); }));
+    check("concise tests have no free-response questions", TOPICS.every((t) => openOf(t, "concise").length === 0));
+    check("free-response questions come from a theory section in the guide", TOPICS.every((t) => ["new", "some", "refresh"].every((level) => testFor(t, level, "thorough").filter((q) => q.kind === "open").every((q) => buildGuide(t, level, "", "thorough").sections.some((s) => s.heading === q.section)))));
+    check("section ids are stable", sectionId("Key ideas") === "section-key-ideas");
+
+    // Code formatting: `inline code`, fenced code blocks and **bold** are split out of guide text.
+    const kinds = (text) => parseRichText(text).map((p) => p.type).join(",");
+    check("plain text is one piece", kinds("just words") === "text");
+    check("bold and inline code are recognised", kinds("use **bold** and `x = 1` here") === "text,bold,text,code,text");
+    const fenced = parseRichText("Run:\n```python\nx = 5\nprint(x)\n```\nDone");
+    check("a fenced block keeps its lines and drops the fences", fenced.some((p) => p.type === "block" && p.text === "x = 5\nprint(x)"));
+    check("text around a fenced block stays text", fenced[0].type === "text" && fenced[fenced.length - 1].type === "text");
+    const boldCode = parseRichText("**`return`** ends it");
+    check("code inside bold text is split out of the bold piece", boldCode[0].type === "bold" && boldCode[0].children.length === 1 && boldCode[0].children[0].type === "code" && boldCode[0].children[0].text === "return");
+    check("an exponent operator in inline code is not read as bold", kinds("the `**` operator") === "text,code,text");
+    check("a dollar sign and math stay in the text pieces", kinds("the value $x^2$ costs") === "text");
+    check("every guide and question has balanced backticks", (() => {
+      const strings = (value) => typeof value === "string" ? [value] : Array.isArray(value) ? value.flatMap(strings) : value && typeof value === "object" ? Object.values(value).flatMap(strings) : [];
+      return TOPICS.every((t) => [...strings(t), ...strings(FREE_RESPONSE[t.id] || [])].every((s) => (s.replace(/```/g, "").match(/`/g) || []).length % 2 === 0));
+    })());
+
+    // The app keeps nothing between visits. If a future feature (such as a calendar) adds saved data,
+    // these two checks should fail on purpose, as a reminder to test saving, loading and reloading.
+    const storedBefore = localStorage.length + sessionStorage.length;
+    TOPICS.slice(0, 5).forEach((t) => buildTest(t, buildGuide(t, "new", "", "thorough")));
+    check("building guides and tests saves nothing in the browser", localStorage.length + sessionStorage.length === storedBefore);
+
+    async function finish() {
+      const files = ["app.js", "guide.js", "explorer.js", "visuals.js", "index.html"];
+      const sources = await Promise.all(files.map((f) => fetch(f).then((r) => r.text())));
+      check("app code does not use browser storage, cookies or a database", sources.every((s) => !/localStorage|sessionStorage|indexedDB|document\.cookie/.test(s)));
+      document.getElementById("out").textContent = results.join("\n");
+      document.title = results.some((r) => r.startsWith("FAIL")) ? "FAIL" : "ALL PASS";
+    }
+    finish();
+  </script>
+</body>
+</html>
